@@ -1,7 +1,7 @@
 oPilot iAgnt Framework & ENSANBLE‑CREATORS v1.0.0
 Industrial AI & Cyber‑Physical Systems Framework
-Autor: Philip Brecha (BRECHAI CREATORS)
-Fecha: 2026
+Autor:LUIS FELIPE DURAN SALINAS  Brecha (BRECHAI CREATORS)(ATACA3000)
+Fecha: 2025
 1. Resumen Ejecutivo
 GoPilot iAgnt es un framework industrial ciberfísico que integra:
 
