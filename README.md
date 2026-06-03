@@ -1,7 +1,7 @@
 # GoPilot iAgnt — Whitepaper Técnico Oficial  
 ### ENSANBLE‑CREATORS v1.0.0  
-### Autor: Philip Brecha (BRECHAI CREATORS)  
-### 2026
+### Autor: LUIS FELIPE DURAN SALINAS Brecha (BRECHAI CREATORS) (ATACA3000)
+### 2025 https://github.com/ataca3000/GoPilot-iAgnt-Whitepaper/edit/main/README.md
 
 ---
 
